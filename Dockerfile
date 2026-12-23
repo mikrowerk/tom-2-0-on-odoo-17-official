@@ -47,12 +47,10 @@ COPY oca-partner-contact ${ADDON_PATH}
 COPY oca_knowledge/document_url ${ADDON_PATH}/document_url
 COPY oca_web/web_remember_tree_column_width ${ADDON_PATH}/web_remember_tree_column_width
 COPY oca_web/web_no_bubble ${ADDON_PATH}/web_no_bubble
-COPY oca_web/web_save_discard_button ${ADDON_PATH}/web_save_discard_button
 COPY oca_web/web_chatter_position ${ADDON_PATH}/web_chatter_position
 # web_dialog_size: superseded by mikrowerk_widgets (TOM-71); kept in the image until it is
 # uninstalled in production, then remove this line
 COPY oca_web/web_dialog_size ${ADDON_PATH}/web_dialog_size
-COPY oca-purchase-workflow/purchase_mass_mail ${ADDON_PATH}/purchase_mass_mail
 COPY oca-social/mail_template_substitute ${ADDON_PATH}/mail_template_substitute
 COPY oca-social/mail_optional_autofollow ${ADDON_PATH}/mail_optional_autofollow
 # copy third party addons
