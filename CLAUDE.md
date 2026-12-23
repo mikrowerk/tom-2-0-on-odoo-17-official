@@ -24,7 +24,7 @@ Hier wird **kein Odoo-Modulcode entwickelt**. Die Add-ons liegen in Git-Submodul
 ### Submodule (alle mit Branch `releases/17-candidate`, relative URLs `../<name>.git`)
 
 - `odoo-tom-jobcontrol`: die Mikrowerk-Module (`jobcontrol`, `mikrowerk_*`); wird **komplett** nach `/mnt/extra-addons` kopiert
-- `griffity_doc_templates`: nur `griffity_templates` wird kopiert
+- `griffity_doc_templates`: wird nicht mehr kopiert; `griffity_templates` heißt seit TOM-295 `mikrowerk_tom_din5008_forms` und liegt in `odoo-tom-jobcontrol`
 - `odoo-tom-third-party-addons`: `copy_section_with_products`, `section_wise_subtotal`
 - OCA: `oca-account-financial-tools`, `oca-account-reconcile`, `oca-bank-payment`, `oca-partner-contact` werden komplett kopiert. Aus `oca_web`, `oca_knowledge`, `oca-purchase-workflow` und `oca-social` werden nur **einzelne Module** übernommen (siehe die `COPY`-Zeilen im `Dockerfile`)
 

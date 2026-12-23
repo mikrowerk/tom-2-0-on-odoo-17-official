@@ -60,8 +60,6 @@ COPY odoo-tom-third-party-addons/section_wise_subtotal ${ADDON_PATH}/section_wis
 # non-module entries (README, .update, .features, .claude) are ignored by Odoo
 COPY odoo-tom-jobcontrol ${ADDON_PATH}
 
-# Copy custom addons
-COPY griffity_doc_templates/griffity_templates ${ADDON_PATH}/griffity_templates
 USER root
 # Ghostscript from the build stage (see top of file); the version is recorded for support cases.
 COPY --from=gs-build /opt/ghostscript /opt/ghostscript
