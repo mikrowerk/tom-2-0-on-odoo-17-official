@@ -1,5 +1,5 @@
 # Add-ons expected under /mnt/extra-addons (T3, addons.sh): one module per line, sorted.
-# Generated from the image of 1904ba9 and cross-checked against the COPY lines in the Dockerfile (2026-10-21).
+# Generated from the image of 1904ba9 and cross-checked against the COPY lines in the Dockerfile (2026-10-21), updated for TOM-279 and TOM-295.
 # Update together with submodule bumps that add or remove modules.
 account_account_tag_code
 account_asset_management
@@ -30,7 +30,6 @@ account_partner_reconcile
 account_partner_required
 account_payment_mode
 account_payment_order
-account_payment_order_early_payment_discount
 account_payment_order_grouped_output
 account_payment_order_notification
 account_payment_order_return
@@ -55,12 +54,13 @@ base_partner_sequence
 copy_section_with_products
 crm_partner_company_group
 document_url
-griffity_templates
 jobcontrol
 mail_optional_autofollow
 mail_template_substitute
 mail_template_substitute_account_move
 mikrowerk_account_payment
+mikrowerk_account_payment_order
+mikrowerk_account_payment_order_discount
 mikrowerk_ai_gateway
 mikrowerk_ai_jobcontrol
 mikrowerk_ai_skills
@@ -89,6 +89,7 @@ mikrowerk_report_pdfa3
 mikrowerk_report_pdfa3_account
 mikrowerk_report_pdfa3_sale
 mikrowerk_sequence_tools
+mikrowerk_tom_din5008_forms
 mikrowerk_widgets
 mikrowerk_widgets_activities
 partner_address_split
@@ -141,11 +142,9 @@ partner_title_active
 partner_tz
 partner_utm_source
 partner_vat_unique
-purchase_mass_mail
 sale_partner_company_group
 section_wise_subtotal
 web_chatter_position
 web_dialog_size
 web_no_bubble
 web_remember_tree_column_width
-web_save_discard_button

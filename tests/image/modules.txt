@@ -1,5 +1,5 @@
-# Modules installed by T4 (install.sh): the 36 init modules of gammadata-odoo-17
-# (saas_docker_compose_infa, services.yml, 2026-10-21). Maintained here.
+# Modules installed by T4 (install.sh): the init modules of gammadata-odoo-17
+# (saas_docker_compose_infa, services.yml, 2026-10-21; TOM-279 and TOM-295 applied). Maintained here.
 account_add_gln
 account_audit_trail
 account_banking_mandate_contact
@@ -8,7 +8,6 @@ account_banking_sepa_credit_transfer
 account_banking_sepa_direct_debit
 account_fiscal_year
 account_move_name_sequence
-account_payment_order_early_payment_discount
 account_payment_order_grouped_output
 account_payment_order_notification
 account_reconcile_oca
@@ -18,9 +17,10 @@ base_vat
 copy_section_with_products
 document_url
 google_gmail
-griffity_templates
 l10n_de
 microsoft_outlook
+mikrowerk_account_payment_order
+mikrowerk_account_payment_order_discount
 mikrowerk_business_dashboards
 mikrowerk_dashboard_account_payment
 mikrowerk_dashboard_email_bridge
@@ -30,9 +30,8 @@ mikrowerk_dashboard_purchase
 mikrowerk_dashboard_sale
 mikrowerk_edi_documents
 mikrowerk_email_improvements_account
+mikrowerk_tom_din5008_forms
 partner_country_lang
-purchase_mass_mail
 section_wise_subtotal
 web_no_bubble
 web_remember_tree_column_width
-web_save_discard_button
