@@ -19,3 +19,6 @@ markdown==3.10.3
 
 # OCA migration scripts (oca-* addons) import this during -u module updates
 openupgradelib
+
+# mikrowerk_edi_documents loads its tests at start, they need it
+parameterized
