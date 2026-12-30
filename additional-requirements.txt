@@ -8,6 +8,8 @@ Unidecode
 rlPyCairo
 google-genai
 thefuzz
+# required by zeep of the base image, which does not bring it along
+platformdirs
 # E-Mail-Bridge client lib, pinned to commit until a release tag exists (TOM-97)
 # tarball instead of git URL, no git needed in the image
 email_bridge_client @ https://github.com/mikrowerk/e-mail-bridge-client-libs/archive/676b2b0.tar.gz#subdirectory=python
