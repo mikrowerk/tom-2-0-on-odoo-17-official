@@ -73,6 +73,7 @@ mikrowerk_dashboard_eventmanagement
 mikrowerk_dashboard_jobcontrol
 mikrowerk_dashboard_purchase
 mikrowerk_dashboard_sale
+mikrowerk_document_matching
 mikrowerk_edi_documents
 mikrowerk_email_bridge
 mikrowerk_email_bridge_account
@@ -83,6 +84,7 @@ mikrowerk_email_bridge_sale
 mikrowerk_email_improvements
 mikrowerk_email_improvements_account
 mikrowerk_eventmanagement
+mikrowerk_invoice_import
 mikrowerk_partner_matching
 mikrowerk_partner_portal
 mikrowerk_report_pdfa3
