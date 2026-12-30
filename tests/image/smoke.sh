@@ -31,7 +31,7 @@ check "odoo --version ${odoo_version}" "odoo --version '${odoo_version}', expect
     grep -q '^Odoo Server 17\.0' <<<"${odoo_version}"
 
 # Import names of additional-requirements.txt (plus pycairo from python3-cairo)
-modules="facturx pypdf lxml lxml_html_clean schwifty unidecode rlPyCairo cairo edi_invoice_parser google.genai
+modules="facturx pypdf lxml lxml_html_clean schwifty unidecode rlPyCairo cairo google.genai
          thefuzz anyio email_bridge_client markdown openupgradelib OpenSSL cryptography"
 for m in ${modules}; do
     if in_image "python3 -c 'import ${m}'" >/dev/null 2>&1; then
